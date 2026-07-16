@@ -539,6 +539,31 @@ h1, h2, h3, h4, h5 {
   height: 100%;
 }
 
+.why-card ul {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+  text-align: left;
+}
+
+.why-card ul li {
+  margin-bottom: 0.8rem;
+  padding-left: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.why-card ul li i {
+  min-width: 22px;
+  font-size: 1.2rem;
+  color: var(--primary);
+}
+
+.cleansing-icon {
+  color: var(--secondary);
+}
+
 .why-card i {
   font-size: 2rem;
   color: var(--secondary);
